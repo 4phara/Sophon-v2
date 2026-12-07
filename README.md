@@ -13,3 +13,6 @@ GitHub Actions refreshes public NASA/JPL, USNO and NOAA data every six hours, su
 
 ## Private Link
 A private Windows companion verifies the owner's Tailscale identity on every allowlisted read-only request. Open the private launch link once; the browser remembers only the HTTPS endpoint locally and reconnects automatically while the PC and Tailscale are available. No pairing code, password, or token is stored. The public website contains no private hostname or owner login. Browser local-network permissions may require Safari. Disconnect clears the remembered endpoint. ASTRA and the visual interface remain independent of the PC.
+
+## Oracle balanced
+Local Qwen3 4B Instruct Q4_K_M via authorized Windows companion. Explicit private Obsidian memories, optional browser voice and thermal guards; no tokens or personal data in this repository. Local model installation required. Rendering is reduced only when Oracle is open.
