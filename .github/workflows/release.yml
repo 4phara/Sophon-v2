@@ -10,8 +10,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          if gh release view v2.0.0 >/dev/null 2>&1; then exit 0; fi
+          if gh release view v2.0.0 >/dev/null 2>&1; then gh release edit v2.0.0 --title "SOPHON V2 — ADAM'S SOPHONS"; exit 0; fi
           git archive --format=zip --output=SOPHON-v2.0.0.zip HEAD
-          gh release create v2.0.0 SOPHON-v2.0.0.zip --target "$GITHUB_SHA" --title "SOPHON V2 — ADAN Narrative" --notes "Public web edition. Exact 3D bundle, 39-stage tour, local-only modules explicitly unavailable. Private recovery excluded."
+          gh release create v2.0.0 SOPHON-v2.0.0.zip --target "$GITHUB_SHA" --title "SOPHON V2 — ADAM'S SOPHONS" --notes "Public web edition. Exact 3D bundle, 39-stage tour, local-only modules explicitly unavailable. Private recovery excluded."
         env:
           GH_TOKEN: ${{ github.token }}
