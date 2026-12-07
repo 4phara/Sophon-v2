@@ -1,0 +1,14 @@
+{
+  "name": "sophon-v2",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild source/gallery.js --bundle --format=iife --platform=browser --target=chrome110 --minify --outfile=sophon-sentinel/gallery.bundle.js"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

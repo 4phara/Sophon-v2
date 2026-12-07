@@ -1,0 +1,1 @@
+(()=>{let last=0;function mark(){const now=Date.now();if(now-last<15000)return;last=now;fetch('/sophon-sentinel/autobot/activity',{method:'POST',cache:'no-store',keepalive:true}).catch(()=>{})}for(const event of ['pointerdown','keydown','touchstart','wheel'])window.addEventListener(event,mark,{passive:true,capture:true});mark();})();
