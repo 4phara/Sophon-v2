@@ -1,4 +1,4 @@
-# SOPHON V2 — ADÁN Narrative
+# SOPHON V2 — ADAM'S SOPHONS
 
 Public web edition of the neural interface. The original compiled 3D engine is preserved byte for byte. Sophia, neural animations, module navigation and the 39-stage guided tour run independently of a private PC. ASTRA uses periodically published public scientific snapshots; timestamps identify the source sample. OMEN, SENTINEL, private Obsidian notes and local Autobot telemetry are deliberately unavailable in this edition. No private host, credentials, personal notes or live machine data are published. Local recovery is retained separately on the owner's machine.
 
